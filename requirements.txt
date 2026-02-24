@@ -1,0 +1,14 @@
+# Combined requirements for local development
+# Backend
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+PyMuPDF>=1.23.0
+python-docx>=1.1.0
+spacy>=3.7.0
+openai>=1.12.0
+python-dotenv>=1.0.0
+# Frontend
+streamlit>=1.28.0
+requests>=2.31.0
